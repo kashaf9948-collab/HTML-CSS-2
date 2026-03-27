@@ -1,0 +1,34 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}   
+body {
+    background-image:url(data:image/jpeg;base64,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);    
+    background-size: cover;
+    background-position: bottom;
+}
+.container {
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+    height: 200px;
+    width: 200px;
+    background-color: rgb(255, 251, 251);
+    border-radius: 50%;
+    border: 2px solid rgb(235, 232, 232);
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    flex-direction: column;
+}  
+/*.triangle_up {
+    height: 0;
+    width: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    z-index: 99;
+    border-bottom: 50px solid green;
+}/*
